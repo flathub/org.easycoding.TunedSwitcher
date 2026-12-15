@@ -18,8 +18,8 @@ modules:
     sources:
       - type: git
         url: https://github.com/xvitaly/tuned-switcher.git
-        tag: v1.1.3
-        commit: 8fbd0ee17eb7cec8ec8dec632ce906cde68b1151
+        tag: v1.1.4
+        commit: 2df134a5603cfac08ea102517fb152827fe9882d
         x-checker-data:
           type: json
           url: https://api.github.com/repos/xvitaly/tuned-switcher/releases/latest
